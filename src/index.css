@@ -1,0 +1,155 @@
+:root {
+  font-family: "Segoe UI", "Meiryo", sans-serif;
+  line-height: 1.5;
+  color: #1f2937;
+  background: #f3f6fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  gap: 16px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.header p {
+  margin: 6px 0 0;
+  color: #4b5563;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d5dde8;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.row.end {
+  justify-content: flex-end;
+}
+
+.grid {
+  display: grid;
+  gap: 10px;
+}
+
+.grid.two {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.grid.three {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+
+input {
+  height: 36px;
+  border: 1px solid #c7d2e1;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.danger {
+  background: #dc2626;
+}
+
+.courses {
+  display: grid;
+  gap: 12px;
+}
+
+.course-card {
+  border: 1px solid #e1e7f0;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fafcff;
+}
+
+.preview-scroll {
+  overflow-x: auto;
+}
+
+.schedule-table {
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+.schedule-table th,
+.schedule-table td {
+  border: 1px solid #d2d9e5;
+  min-width: 90px;
+  text-align: center;
+  height: 36px;
+  padding: 4px;
+}
+
+.schedule-table thead th {
+  background: #e9eef9;
+}
+
+.schedule-table tbody th {
+  min-width: 220px;
+  text-align: left;
+  background: #f8fafc;
+}
+
+.error-list {
+  margin: 12px 0 0;
+  color: #b91c1c;
+}
+
+.warning-list {
+  margin: 0;
+  color: #92400e;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
